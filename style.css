@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: #174f7d;
+}
+
+.navbar {
+    border-bottom: 3px solid #07558c;
+    padding: 12px;
+}
+
+.logo {
+    width: 150px;
+    height: auto;
+}
+
+
+.school-name {
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.home-section h1 {
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.intro {
+    font-size: 13px;
+    color: #444;
+    margin-bottom: 20px;
+}
+
+
+.about-text {
+    text-align: center;
+    color: #333;
+    font-size: 11px;
+    max-width: 650px;
+    margin: 30px auto 50px;
+}
+
+.about-text p {
+    margin-bottom: 12px;
+}
+
+.programs-section {
+    padding: 20px 0 50px;
+    text-align: center;
+}
+
+.programs-section h2,
+.campuses-section h2 {
+    color: #07558c;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.program-card {
+    margin-bottom: 25px;
+}
+
+.program-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.program-card h6 {
+    color: black;
+    font-size: 11px;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.campuses-section{ 
+    text-align: center;
+    padding: 20px 0 55px;
+}
+
+.campus-description {
+    font-size: 12px;
+    color: #444;
+    max-width: 650px;
+    margin: 0 auto 20px;
+}
+
+.campus-card {
+    margin-bottom: 25px;
+}
+
+
+.campus-card h6 {
+    color: black;
+    font-size: 11px;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+footer {
+    background-color: white;
+    border-top: 1px solid #ddd;
+    padding: 40px 0;
+    color: #333;
+}
